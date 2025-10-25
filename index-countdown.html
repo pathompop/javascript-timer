@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style-countdown.css">
+    <title>countdown</title>
+</head>
+<body>
+
+    <div class="select-timer">
+        <a href="index-countdown.html">
+            <button class="select-button">เคาท์ดาว</button>
+        </a>
+        <a href="index-stopwatch.html">
+            <button class="select-button">จับเวลา</button>
+        </a>
+    </div>
+    
+    <div class="button-container">
+        <button class="button-light" id="light">light</button>
+        <button class="button-dark" id="dark">dark</button>
+    </div>
+    
+    <div class="timer">
+        <div class="display">5:00</div>
+
+        <div class="add-time">
+            <button class="button-add30sec" id="add30s">+30 sec</button>
+            <button class="button-add1m " id="add1m">+1 min</button>
+            <button class="button-add5m" id=add5m>+5 min</button>
+        </div>
+    </div>
+
+    <div class="control-buttons">
+        <button class="button-start" id="start">start</button>
+        <button class="button-play hidden-cb" id="play">start</button>
+        <button class="button-pause hidden-cb" id="pause">stop</button>
+        <button class="button-reset hidden-cb" id="reset">reset</button>
+    </div>
+
+    <script src="script-countdown.js"></script>
+</body>
+</html>
